@@ -169,9 +169,12 @@ Walk a set distance.
 walking:
   type: "walking"
   distance: 1000                        # distance in blocks travelled
+  mode: walking                         # (OPTIONAL) specific mode of transport
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+The accepted values for `mode` are: `boat`, `horse`, `pig`, `sneaking`, `walking`, `running`, `swimming`. If `mode` is not specified, any mode of transport will count towards the task.
+
 ## `inventory`
 Obtain a set of items.
 ```yaml
@@ -485,6 +488,7 @@ Deliver a set of items to a NPC.
 citizensdeliver:
   type: "citizens_deliver"
   npc-name: "Gerald"                    # name of NPC
+  # OR npc-id: "npc1"                     ID of NPC (mutally exclusive with npc-name)
   item: RAW_BEEF                        # name of item (can be id or minecraft name)
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
@@ -492,6 +496,8 @@ citizensdeliver:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+`npc-name` and `npc-id` are mutally exclusive. Specify one or the other.
+
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
 
 **First alternative layout**
@@ -521,6 +527,7 @@ This alternative layout allows for referencing [quest items](Defining-items#ques
 beef:
   type: "citizens_deliver"
   npc-name: "Gerald"                    # name of NPC
+  # OR npc-id: "npc1"                     ID of NPC (mutally exclusive with npc-name)
   item:                                 # USING quest-item
     quest-item: "specialbeef"
   amount: 8                             # amount of item needed
@@ -538,6 +545,7 @@ citizensinteract:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+`npc-name` and `npc-id` are mutally exclusive. Specify one or the other.
 ## `askyblock_level`
 Reach a certain island level using ASkyBlock.
 ```yaml
