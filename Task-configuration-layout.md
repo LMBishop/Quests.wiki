@@ -542,6 +542,7 @@ Interact with (right-click) an NPC.
 citizensinteract:
   type: "citizens_interact"
   npc-name: "Gerald"                    # name of NPC
+  # OR npc-id: "npc1"                     ID of NPC (mutally exclusive with npc-name)
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
