@@ -28,9 +28,9 @@ An '''ItemStack''' is a '''representation of an item''' in an inventory. Every c
 |-
 ! Field !! Optional !! Minecraft Version !! More Information
 |-
-| <code>name</code> || ❌ || - || [[Defining items#Name|Jump]]
-|-
 | <code>item</code> || ❌ || - || [[Defining items#Item|Jump]]
+|-
+| <code>name</code> || ✅ <sup>*</sup> || - || [[Defining items#Name|Jump]]
 |-
 | <code>lore</code> || ✅ || - || [[Defining items#Lore|Jump]]
 |-
@@ -46,6 +46,7 @@ An '''ItemStack''' is a '''representation of an item''' in an inventory. Every c
 |-
 | <code>owner-<nowiki>[...]</nowiki></code> || ✅ || 1.8+ || [[Defining items#Owner (skulls)|Jump]]
 |}
+<sup>*: The name must be defined for the display item of Quests.</sup>
 
 === Configuration layout ===
 ```yaml
@@ -58,16 +59,6 @@ item:
   # etc.
 ```
 === Examples ===
-==== Name ====
-:''<code>name</code>''
-
-The name is displayed at the top of the item when hovered over, or just above the hotbar when selected.
-
-```yaml
-item:
-  name: "&2&lSuper Cool Name"
-  ...
-```
 
 ==== Item ====
 :''<code>item</code> or <code>type</code or <code>material</code>''
@@ -76,6 +67,17 @@ The item is the material the itemstack is made out of. Please see the [https://h
 ```yaml
 item:
   item: "WHEAT"
+  ...
+```
+
+==== Name ====
+:''<code>name</code>''
+
+The name is displayed at the top of the item when hovered over, or just above the hotbar when selected.
+
+```yaml
+item:
+  name: "&2&lSuper Cool Name"
   ...
 ```
 
