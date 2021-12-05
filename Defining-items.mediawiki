@@ -1,6 +1,27 @@
-= Defining items =
+__NOTOC__
 
 An '''ItemStack''' is a '''representation of an item''' in an inventory. Every configured ItemStack in Quests is parsed the exact same way. This page gives guidance on how to define items with specific attributes.
+
+== Table of contents ==
+* [[Defining items#Configurable options|Configurable options]]
+** [[Defining items#Configuration layout|Configuration layout]]
+** [[Defining items#Examples|Examples]]
+*** [[Defining items#Name|Name]]
+*** [[Defining items#Item|Item]]
+*** [[Defining items#Lore|Lore]]
+*** [[Defining items#Enchantments|Enchantments]]
+*** [[Defining items#Item flags|Item flags]]
+*** [[Defining items#Unbreakable|Unbreakable]]
+*** [[Defining items#Attribute modifiers|Attribute modifiers]]
+*** [[Defining items#Custom model data|Custom model data]]
+*** [[Defining items#Owner|Owner]]
+* [[Defining items#Quest items|Quest items]]
+** [[Defining items#Importing items|Importing items]]
+** [[Defining items#Manually defined items|Manually defined items]]
+*** [[Defining items#Defined|Defined]]
+*** [[Defining items#MMOItems|MMOItems]]
+*** [[Defining items#Slimefun|Slimefun]]
+** [[Defining items#Referencing a quest item|Referencing a quest item]]
 
 == Configurable options ==
 {|
@@ -215,7 +236,6 @@ item:
 === Referencing a quest item ===
 In most cases where an ItemStack is accepted in Quests, you can simply provide the ID of the quest item under the key <code><nowiki>quest-item</nowiki></code>.
 
-==== Example ====
 ```yaml
 # Within a task
 type: "inventory"
