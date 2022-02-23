@@ -42,3 +42,33 @@ global-quest-display:
 [[https://i.imgur.com/l0FI5Ma.png]]
 
 If you do not want this, simply remove the section.
+
+== Global macros ==
+: ⚠️ ''This section documents an unreleased feature.''
+Global macros are designed to help you reduce repetition across your configuration files by centralizing values in your config.yml. Think of them as your own variables/placeholders which you can use in your quest files.
+
+To explain this feature, an example is more appropriate.
+
+In your config.yml, you can add a macro under the <code>global-macros</code> section:
+```
+global-macros:
+  ...
+  # <name of macro>: <string value of macro>
+  top-bar: "&6---&7---&6---"
+```
+
+To use these in your quests, simply reference it by using <code><nowiki><$m name-of-macro $m></nowiki></code>. Macro names '''cannot have spaces'''.
+
+For example, to use the <code>top-bar</code> macro in <code>example-quest.yml</code>:
+```yaml
+tasks:
+  ...
+display:
+  ...
+  lore-normal:
+    - "<$m top-bar $>"
+    - "..."
+  ...
+```
+
+
