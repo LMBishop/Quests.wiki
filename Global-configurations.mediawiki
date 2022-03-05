@@ -44,7 +44,6 @@ global-quest-display:
 If you do not want this, simply remove the section.
 
 == Global macros ==
-: ⚠️ ''This section documents an unreleased feature.''
 Global macros are designed to help you reduce repetition across your configuration files by centralizing values in your config.yml. Think of them as your own variables/placeholders which you can use in your quest files.
 
 To explain this feature, an example is more appropriate.
