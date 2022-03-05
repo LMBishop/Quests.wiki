@@ -18,6 +18,7 @@ Quests allows you to configure '''basic options''' for the plugin. These can all
 * [[Basic options#GUI hide categories if no permission|GUI hide categoires if no permission]]
 * [[Basic options#GUI use PlaceholderAPI|GUI use PlaceholderAPI]]
 * [[Basic options#GUI truncate requirements|GUI truncate requirements]]
+* [[Basic options#GUI actions|GUI actions]]
 * [[Basic options#Quest autostart|Quest autostart]]
 * [[Basic options#Quest autotrack|Quest autotrack]]
 * [[Basic options#Verbose logging level|Verbose logging level]]
@@ -214,6 +215,18 @@ Choose whether or not the displayed quest requirements for specific quests shoul
 options:
   ...
   gui-truncate-requirements: true
+```
+
+== GUI actions ==
+:''<code>options.gui-actions</code>''
+Set the click actions for the UI. For a list of click types, check the [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html ClickType javadoc page].
+```yaml
+options:
+  ...
+  gui-actions:
+    start-quest: "LEFT"
+    track-quest: "MIDDLE"
+    cancel-quest: "RIGHT"
 ```
 
 == Quest autostart ==
