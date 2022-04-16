@@ -30,6 +30,8 @@ custom-elements:
           - "&7This is purely cosmetic."
         type: "NETHERRACK"
       repeat: 3 # repeats for 3 more slots
+      commands:
+          - "this command will be executed if the player click on this item"
 ```
 
 These custom elements take precedence over quest items, as quests and categories will fill empty slots once all the custom items have been set.
