@@ -46,24 +46,24 @@ options:
 You must also configure the plugin to connect to the database.
 
 ```yaml
-    database-settings:
-      network:
-        database: "minecraft"
-        username: "root"
-        password: ""
-        address: "localhost:3306"
+      database-settings:
+        network:
+          database: "minecraft"
+          username: "root"
+          password: ""
+          address: "localhost:3306"
 ```
 
 The database specified '''must''' exist before connecting Quests to it. The address is given in the following format: ip:port (e.g 127.0.0.1:3306).
 
 There are also some other options you can configure, as Quests uses HikariCP to manage its connections to the database. You can see descriptions of each option on the [https://github.com/brettwooldridge/HikariCP HikariCP README].
 ```yaml
-      connection-pool-settings:
-        maximum-pool-size: 8
-        minimum-idle: 8
-        maximum-lifetime: 1800000
-        connection-timeout: 5000
-      table-prefix: "quests_"
+        connection-pool-settings:
+          maximum-pool-size: 8
+          minimum-idle: 8
+          maximum-lifetime: 1800000
+          connection-timeout: 5000
+        table-prefix: "quests_"
 ```
 
 == Data synchronisiation ==
