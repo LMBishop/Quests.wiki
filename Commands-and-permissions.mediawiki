@@ -4,6 +4,7 @@
 * '''/quests help''' - view help screen for quests commands
 * '''/quests started''' - view a menu of started quests
 * '''/quests random <nowiki>[category]</nowiki>''' - start a random quest <nowiki>[in a random category]</nowiki>
+* '''/quests cancel <nowiki><questid/*></nowiki>''' - cancel quest by id
 * '''/quests q/quest <nowiki><questid></nowiki> <nowiki><start|track|cancel></nowiki>''' - start quest directly by ID.
 * '''/quests c/category <nowiki><categoryid></nowiki>''' - open category directly by ID.
 * '''/quests a/admin''' - view help for admins
