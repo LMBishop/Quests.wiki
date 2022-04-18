@@ -25,10 +25,10 @@ An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/
 ** [[Creating a quest#Cooldown|Cooldown]]
 ** [[Creating a quest#Sort order|Sort order]]
 ** [[Creating a quest#Autostart|Autostart]]
-** [[Creating a quest#Quest completed display|Quest completed display]]
-** [[Creating a quest#Quest cooldown display|Quest cooldown display]]
-** [[Creating a quest#Quest permission display|Quest permission display]]
-** [[Creating a quest#Quest locked display|Quest locked display]]
+** [[Creating a quest#completed display|Completed display]]
+** [[Creating a quest#cooldown display|Cooldown display]]
+** [[Creating a quest#permission display|Permission display]]
+** [[Creating a quest#locked display|Locked display]]
 
 == Quest ID ==
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
