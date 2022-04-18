@@ -25,7 +25,12 @@ The lore (description) of the item.
 
 The type (material name/id) of item.
 
-=== Permission required ===
-:''<code>display.permission-required</code>''
+== Permission required ==
+:''<code>permission-required</code>''
 
 Whether permission is needed to open this category, or start quests within it. This permission will follow this format: <code><nowiki>quests.category.<category></nowiki></code>`.
+
+== Hidden ==
+:''<code>hidden</code>''
+
+Whether this category is shown in the main quests menu.
