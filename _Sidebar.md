@@ -14,6 +14,7 @@
 * [Creating a quest](Creating-a-quest)
 * [Creating a category](Creating-a-category)
 * [Global configurations](Global-Configurations)
+* [GUI configuration](GUI-configuration)
 * [Custom GUI items](Custom-GUI-items)
 * [Configuration problems](Configuration-problems)
 * [Storage providers](Storage-providers)
