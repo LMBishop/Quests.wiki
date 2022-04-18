@@ -399,9 +399,13 @@ Farm a set amount of any crop. For versions under 1.13, use [blockbreakcertain](
 farming:
   type: "farming"
   amount: 10                            # amount of blocks to be broken
+  mode: "break"                         # (OPTIONAL) the specific mode of farming
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+
+`mode` accepts either "break" or "harvest". A harvest is where a block drops an item (usually a crop) but does not change state. If `mode` is not defined, both will be accepted.
+
 ## `farmingcertain`
 **Requires 1.13+**  
 Farm a set amount of a specific crop. For versions under 1.13, use [blockbreakcertain](#blockbreakcertain) with data codes.
@@ -410,10 +414,13 @@ farming:
   type: "farmingcertain"
   amount: 10                            # amount of blocks to be brkoen
   block: WHEAT                          # name of block (can be id or minecraft name)
+  mode: "break"                         # (OPTIONAL) the specific mode of farming
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
 Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) for item names. 
+
+`mode` accepts either "break" or "harvest". A harvest is where a block drops an item (usually a crop) but does not change state. If `mode` is not defined, both will be accepted.
 
 **Alternative layout**
 
