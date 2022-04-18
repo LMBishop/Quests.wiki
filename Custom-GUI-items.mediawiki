@@ -34,6 +34,10 @@ custom-elements:
           - "this command will be executed if the player click on this item"
 ```
 
+The optional <code>repeat</code> field will repeat the item for consecutive slots after that. 
+
+The optional <code>commands</code> list will execute commands if the player clicks on the item. The <code>{player}</code> placeholder can be used to substitute the player name.
+
 These custom elements take precedence over quest items, as quests and categories will fill empty slots once all the custom items have been set.
 
 [[https://i.imgur.com/5odcqM9.png]]
