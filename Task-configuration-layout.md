@@ -184,10 +184,13 @@ beef:
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+`accept-partial-completion` will remove any matching items from the player at any given point. This will have no effect if `remove-items-when-complete` is false. Turning this on may cause players to become confused as to why their items are disappearing if they are unaware of the active quest.
 
 **First alternative layout**
 
@@ -202,6 +205,7 @@ beef:
      - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -217,6 +221,7 @@ beef:
     quest-item: "specialbeef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -500,12 +505,15 @@ citizensdeliver:
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
 `npc-name` and `npc-id` are mutally exclusive. Specify one or the other.
 
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+`accept-partial-completion` will remove any matching items when the player interacts with the NPS. This will have no effect if `remove-items-when-complete` is false.
 
 **First alternative layout**
 
@@ -521,6 +529,7 @@ beef:
      - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -539,6 +548,7 @@ beef:
     quest-item: "specialbeef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  accept-partial-completion: false      # (OPTIONAL) allow partial deliveries - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
