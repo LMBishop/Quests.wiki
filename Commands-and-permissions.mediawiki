@@ -11,6 +11,7 @@
 ** '''/quests a/admin opengui''' - view help for opengui
 *** '''/quests a/admin opengui q/quest <nowiki><player></nowiki>''' - forcefully open quests GUI for player (bypassing quests.command permission)
 *** '''/quests a/admin opengui c/category <nowiki><player></nowiki> <nowiki><categoryid></nowiki>''' - forcefully open category by ID for player (bypassing quests.command permission)
+*** '''/quests a/admin opengui started <nowiki><player></nowiki>''' - forcefully open the started menu for player (bypassing quests.command permission)
 ** '''/quests a/admin moddata''' - view help for opengui
 *** '''/quests a/admin moddata fullreset <nowiki><player></nowiki>''' - fully clear a players data file
 *** '''/quests a/admin moddata reset <nowiki><player></nowiki> <nowiki><questid></nowiki>''' - clear a players data for a specifc quest
