@@ -25,7 +25,10 @@ An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/
 ** [[Creating a quest#Cooldown|Cooldown]]
 ** [[Creating a quest#Sort order|Sort order]]
 ** [[Creating a quest#Autostart|Autostart]]
-
+** [[Creating a quest#Quest completed display|Quest completed display]]
+** [[Creating a quest#Quest cooldown display|Quest cooldown display]]
+** [[Creating a quest#Quest permission display|Quest permission display]]
+** [[Creating a quest#Quest locked display|Quest locked display]]
 
 == Quest ID ==
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
@@ -171,7 +174,7 @@ options:
 
 ```yaml
 options:
-  ..
+  ...
   cooldown:
     enabled: true
     time: 1440     # minutes
@@ -182,7 +185,7 @@ options:
 
 ```yaml
 options:
-  ..
+  ...
   sort-order: 1
 ```
 === Autostart ===
@@ -191,6 +194,50 @@ options:
 
 ```yaml
 options:
-  ..
+  ...
   autostart: true
+```
+
+=== Completed display ===
+:''<code>options.completed-display</code>''
+'''Optional.''' The display item this quest should take if it is completed. This accepts the standard ItemStack definition format described in [[Defining items]]. If this option is not specified, the display item [[GUI-configuration#quest-completed-display|defined in the main config.yml]] will be used.
+
+```yaml
+options:
+  ...
+  completed-display:
+    type: "STEAK"
+```
+
+=== Cooldown display ===
+:''<code>options.cooldown-display</code>''
+'''Optional.''' The display item this quest should take if it is on cooldown. This accepts the standard ItemStack definition format described in [[Defining items]]. If this option is not specified, the display item [[GUI-configuration#quest-cooldown-display|defined in the main config.yml]] will be used.
+
+```yaml
+options:
+  ...
+  cooldown-display:
+    type: "STEAK"
+```
+
+=== Permission display ===
+:''<code>options.permission-display</code>''
+'''Optional.''' The display item this quest should take if the player does not have permission to start it. This accepts the standard ItemStack definition format described in [[Defining items]]. If this option is not specified, the display item [[GUI-configuration#quest-permission-display|defined in the main config.yml]] will be used.
+
+```yaml
+options:
+  ...
+  permission-display:
+    type: "STEAK"
+```
+
+=== Locked display ===
+:''<code>options.locked-display</code>''
+'''Optional.''' The display item this quest should take if the player has not unlocked it. This accepts the standard ItemStack definition format described in [[Defining items]]. If this option is not specified, the display item [[GUI-configuration#quest-locked-display|defined in the main config.yml]] will be used.
+
+```yaml
+options:
+  ...
+  locked-display:
+    type: "STEAK"
 ```
