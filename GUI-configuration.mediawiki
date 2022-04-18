@@ -1,3 +1,5 @@
+:''See also [[Custom GUI items]] and [[Defining items]].''
+
 The '''GUI configuration''' is defined in the <code>config.yml</code>. These define the static UI elements such as the back button, quest locked display etc. All options accept the standard ItemStack definition format described in [[Defining items]].
 
 == Back button ==
