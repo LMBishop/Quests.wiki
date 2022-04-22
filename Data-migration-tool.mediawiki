@@ -5,7 +5,7 @@ The <code>from</code> section is the configuration for the storage provider you 
 When you have entered the information for both systems, you must set the <code>ready</code> flag to '''true''' at the end of the file. Then, to execute the migration, run the following command:
 
 ```
- /quests admin migratedata confirm
+ /quests admin migratedata execute
 ```
 
 : ⚠️ '''It is advised that you do this process on a server with no players online.''' You should set a whitelist, or turn on maintenence mode, before migrating data, and these commands should be done through your server console. Trying this process with players online may result in unexpected behaviour, or worse, potential data corruption!
