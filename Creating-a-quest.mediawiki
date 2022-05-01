@@ -181,6 +181,7 @@ options:
     time: 1440     # minutes
 ```
 === Time limit ===
+:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
 :''<code>options.time-limit</code>''
 '''Optional.''' Whether or not this quest has a time limit to complete it. If the time limit is reached, the quest will be cancelled and progress reset.
 
