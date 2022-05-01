@@ -23,6 +23,7 @@ An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/
 ** [[Creating a quest#Permission required|Permission required]]
 ** [[Creating a quest#Repeatable|Repeatable]]
 ** [[Creating a quest#Cooldown|Cooldown]]
+** [[Creating a quest#Time limit|Time limit]]
 ** [[Creating a quest#Sort order|Sort order]]
 ** [[Creating a quest#Autostart|Autostart]]
 ** [[Creating a quest#completed display|Completed display]]
@@ -176,6 +177,17 @@ options:
 options:
   ...
   cooldown:
+    enabled: true
+    time: 1440     # minutes
+```
+=== Time limit ===
+:''<code>options.time-limit</code>''
+'''Optional.''' Whether or not this quest has a time limit to complete it. If the time limit is reached, the quest will be cancelled and progress reset.
+
+```yaml
+options:
+  ...
+  time-limit:
     enabled: true
     time: 1440     # minutes
 ```
