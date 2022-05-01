@@ -21,6 +21,8 @@ An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/
 ** [[Creating a quest#Category|Category]]
 ** [[Creating a quest#Requirements|Requirements]]
 ** [[Creating a quest#Permission required|Permission required]]
+** [[Creating a quest#Cancellable|Cancellable]]
+** [[Creating a quest#Counts towards limit|Counts towards limit]]
 ** [[Creating a quest#Repeatable|Repeatable]]
 ** [[Creating a quest#Cooldown|Cooldown]]
 ** [[Creating a quest#Time limit|Time limit]]
@@ -160,6 +162,26 @@ options:
   ...
   permission-required: false
 ```
+=== Cancellable ===
+:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
+:''<code>options.cancellable</code>''
+'''Optional.''' Whether or not this quest can be cancelled. If global or local quest autostart is enabled, or is cancelling quests is disabled, then this option is ignored.
+
+```yaml
+options:
+  ...
+  cancellable: false
+```
+=== Counts towards limit ===
+:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
+:''<code>options.counts-towards-limit</code>''
+'''Optional.''' Whether or not this quest counts towards the players quest started limit. If global quest autostart is enabled, this will have no effect as quest limits are disabled.
+
+```yaml
+options:
+  ...
+  counts-towards-limit: false
+```
 === Repeatable ===
 :''<code>options.repeatable</code>''
 '''Optional.''' Whether or not the quest can be replayed.
@@ -204,6 +226,8 @@ options:
 === Autostart ===
 :''<code>options.autostart</code>''
 '''Optional.''' Whether or not the quest should automatically be started. This is similar to enabling quest autostart for the entire plugin, but specific only to this quest, meaning it cannot be cancelled and counts towards the players quest started limit.
+
+See [[Creating a quest#Counts towards limit|§ counts towards limit]] if you do not want autostart quests to count towards the quest started limit.
 
 ```yaml
 options:
