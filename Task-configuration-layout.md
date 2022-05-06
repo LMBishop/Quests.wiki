@@ -493,6 +493,25 @@ command:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+## `smelting`
+Cook a set amount of any item.
+```yaml
+smelting:
+  type: "smelting"
+  amount: 10                            # amount to smelt
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+## `smeltingcertain`
+Cook a set amount of a specific item.
+```yaml
+smeltingcertain:
+  type: "smeltingcertain"
+  amount: 10                            # amount to smelt
+  item: STEAK                           # type of item 
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 This task may not work for commands not registered (i.e commands made with plugins like DeluxeMenu).
 ## `citizens_deliver`
 Deliver a set of items to a NPC.
