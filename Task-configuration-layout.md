@@ -512,7 +512,6 @@ smeltingcertain:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-This task may not work for commands not registered (i.e commands made with plugins like DeluxeMenu).
 ## `citizens_deliver`
 Deliver a set of items to a NPC.
 ```yaml
