@@ -36,6 +36,8 @@ The following Task Types come with the plugin and are activated automatically
 * **[shearing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
 * **[walking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
+* **[smelting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#smelting)** - Smelt a set amount of items.
+* **[smeltingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#smeltingcertain)** - Smelt a set amount of a specific item.
 
 ## Dependent task types
 The following Task Types come with the plugin, but require another plugin installed to activate:
