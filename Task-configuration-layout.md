@@ -493,6 +493,9 @@ command:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+
+This task may not work for commands not properly registered with the server (e.g. commands made with plugins like DeluxeMenu).
+
 ## `smelting`
 Cook a set amount of any item.
 ```yaml
