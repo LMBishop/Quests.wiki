@@ -41,6 +41,7 @@ Jump to section:
 |---|---|
 |`%quests_quest:<quest-id>%`|Returns the **display name** of the quest **`<quest-id>`**.|
 |`%quests_quest:<quest-id>_started%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is started by the player.|
+|`%quests_quest:<quest-id>_starteddate%`|Returns a **date formatted as DD/MM/YYYY\*\*\*, or "Never"** on when the quest **`<quest-id>`** was started by the player.|
 |`%quests_quest:<quest-id>_completed%`|**\*** Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player.|
 |`%quests_quest:<quest-id>_completedbefore%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player **at least once**.|
 |`%quests_quest:<quest-id>_completiondate%`|Returns a **date formatted as DD/MM/YYYY\*\*\*, or "Never"** on when the quest **`<quest-id>`** was completed by the player.|
@@ -55,6 +56,7 @@ Jump to section:
 |---|---|
 |`%quests_tracked%`|Returns the **display name** of the **players tracked quest** (or "No tracked quest").|
 |`%quests_tracked_started%`|Returns **true/false** on whether or not the **players tracked quest** is started.|
+|`%quests_tracked_starteddate%`|Returns a **date formatted as DD/MM/YYYY\*\*\*, or "Never"** on when the **players tracked quest** was started by the player.|
 |`%quests_tracked_completed%`|**\*** Returns **true/false** on whether or not the **players tracked quest** is completed.|
 |`%quests_tracked_completedbefore%`|Returns **true/false** on whether or not the **players tracked quest** is completed **at least once**.|
 |`%quests_tracked_completiondate%`|Returns a **date formatted as DD/MM/YYYY\*\*\*, or "Never"** on when the **players tracked quest** was completed by the player.|
