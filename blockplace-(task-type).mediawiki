@@ -1,5 +1,7 @@
 Place a set amount of blocks.
 
+Since Quests v3.13, <code>blockplacecertain</code> and <code>blockplace</code> have been merged into one.
+
 == Options ==
 {|
 |-
@@ -61,7 +63,7 @@ Place 10 of stone:
 
 ```yaml
 buildingstone:
-  type: "blockplacecertain"
+  type: "blockplace"
   amount: 10                            # amount of blocks to be placed
   block: STONE                          # name of block (minecraft name)
   data: 1                               # (OPTIONAL) data code
@@ -74,7 +76,7 @@ Place 10 of either stone or gold ore:
 
 ```yaml
 buildingmultiple:
-  type: "blockplacecertain"
+  type: "blockplace"
   amount: 10                            # amount of blocks to be placed
   blocks:                               # name of blocks which will count towards progress
    - STONE
