@@ -31,7 +31,7 @@ Since Quests v3.13, <code>blockplacecertain</code> and <code>blockplace</code> h
 | Integer
 | No
 | 0
-| This field is not used in Minecraft versions 1.13+.
+| This field is not used in Minecraft versions 1.13+, nor is it compatible with lists of blocks.
 |-
 | <code>reverse-if-broken</code>
 | Whether breaking blocks should decrement from the quest progress.
