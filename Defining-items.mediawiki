@@ -188,6 +188,7 @@ The types of quest items are as follows:
 * <code>defined</code> (items manually written following the format above)
 * <code>mmoitems</code> (items from MMOItems)
 * <code>slimefun</code> (items from Slimefun)
+* <code>executableitems</code> (items from ExecutableItems)
 
 === Importing items ===
 '''Importing''' an item means creating a new quest item '''from the item you are holding''' in game. To do this, simply hold the desired item and run <code>/q a items import <nowiki><id></nowiki></code>, where <code><nowiki><id></nowiki></code> is the desired name of the item. Your item will be saved to file items/<nowiki><id></nowiki>.yml, '''with the type 'raw''''.
@@ -233,6 +234,17 @@ items/testitem.yml
 type: "slimefun"
 item:
   id: "slimefun_item_id"  #slimefun id
+```
+
+==== ExecutableItems ====
+'''ExecutableItems quest items''' are ItemStacks which belong to the ExecutableItems plugin.
+```
+items/testitem.yml
+```
+```yaml
+type: "executableitems"
+item:
+  id: "executableitems_id"  #executableitems id
 ```
 
 === Referencing a quest item ===
