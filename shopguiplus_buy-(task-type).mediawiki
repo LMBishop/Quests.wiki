@@ -1,6 +1,8 @@
 : ''Requires the ShopGUI+ plugin to activate.''
 
-Buya certain number of items from a ShopGUI+ shop.
+Buy a certain number of items from a ShopGUI+ shop.
+
+Since Quests v3.13, <code>shopguiplus_buycertain</code> and <code>shopguiplus_buy</code> have been merged into one.
 
 == Options ==
 {|
