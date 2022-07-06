@@ -19,9 +19,14 @@
 *** '''/quests a/admin moddata complete <nowiki><player></nowiki> <nowiki><questid></nowiki>''' - complete a quest for a player
 *** '''/quests a/admin moddata random <nowiki><player></nowiki> [category]''' - start a random a quest for a player <nowiki>[in a category]</nowiki>
 *** ''These commands modify quest progress for players. Use them cautiously. Changes are irreversible.''
+** '''/quests a/admin items''' - view registered quest items.
+*** '''/quests a/admin items <nowiki>import <id></nowiki>''' - import a held quest item.
+*** '''/quests a/admin items <nowiki>give <player> <id> [amount]</nowiki>''' - give a player a quest item.
+** '''/quests a/admin debug''' - view help for the quests debugger.
+*** '''/quests a/admin debug report''' - generate a debug report.
+*** '''/quests a/admin debug <nowiki>quest <quest|*> <all|self></nowiki>''' - enable debug messages for a specific quest, or all of them.
 ** '''/quests a/admin types <nowiki>[type]</nowiki>''' - view activated task types, and information on a specific one.
 ** '''/quests a/admin info <nowiki>[quest]</nowiki>''' - view loaded quests, and information on a specific one.
-** '''/quests a/admin items <nowiki>[import <id>]</nowiki>''' - view registered quest items.
 ** '''/quests a/admin reload''' - reload Quests.
 ** '''/quests a/admin config''' - see config problems.
 ** '''/quests a/admin update''' - check for updates.
