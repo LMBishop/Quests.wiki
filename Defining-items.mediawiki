@@ -21,6 +21,7 @@ An '''ItemStack''' is a '''representation of an item''' in an inventory. Every c
 *** [[Defining items#Defined|Defined]]
 *** [[Defining items#MMOItems|MMOItems]]
 *** [[Defining items#Slimefun|Slimefun]]
+*** [[Defining items#ExecutableItems|ExecutableItems]]
 ** [[Defining items#Referencing a quest item|Referencing a quest item]]
 
 == Configurable options ==
