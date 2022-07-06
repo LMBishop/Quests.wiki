@@ -1,4 +1,4 @@
-: Requires the ASkyBlock plugin to activate.
+: ''Requires the ASkyBlock plugin to activate.''
 
 Reach a certain ASkyBlock level.
 
