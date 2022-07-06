@@ -22,9 +22,9 @@
 ** '''/quests a/admin items''' - view registered quest items.
 *** '''/quests a/admin items <nowiki>import <id></nowiki>''' - import a held quest item.
 *** '''/quests a/admin items <nowiki>give <player> <id> [amount]</nowiki>''' - give a player a quest item.
-** '''/quests a/admin debug''' - view help for the quests debugger.
+** '''/quests a/admin debug''' - view help for the [[quest debugger]].
 *** '''/quests a/admin debug report''' - generate a debug report.
-*** '''/quests a/admin debug <nowiki>quest <quest|*> <all|self></nowiki>''' - enable debug messages for a specific quest, or all of them.
+*** '''/quests a/admin debug <nowiki>quest <quest/*> <all/self></nowiki>''' - enable debug messages for a specific quest, or all of them.
 ** '''/quests a/admin types <nowiki>[type]</nowiki>''' - view activated task types, and information on a specific one.
 ** '''/quests a/admin info <nowiki>[quest]</nowiki>''' - view loaded quests, and information on a specific one.
 ** '''/quests a/admin reload''' - reload Quests.
