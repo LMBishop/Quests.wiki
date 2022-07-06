@@ -47,16 +47,12 @@ Enchant an item.
 |}
 
 == Examples ==
-Obtain 8 of <code>BEEF</code>:
+Enchant 10 items:
 
 ```yaml
-beef:
-  type: "inventory"
-  item: BEEF                           # name of item (can be id or minecraft name)
-  amount: 8                             # amount of item needed
-  data: 0                               # (OPTIONAL) data code
-  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
-  allow-partial-completion: false       # (OPTIONAL) allow partial deliveries - default: true
+enchanting:
+  type: "enchanting"
+  amount: 10                            # amount of items enchanted
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
