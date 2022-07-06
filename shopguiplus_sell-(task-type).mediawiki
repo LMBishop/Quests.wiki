@@ -2,6 +2,8 @@
 
 Sell a certain number of items to a ShopGUI+ shop.
 
+Since Quests v3.13, <code>shopguiplus_sellcertain</code> and <code>shopguiplus_sell</code> have been merged into one.
+
 == Options ==
 {|
 |-
@@ -39,7 +41,7 @@ Sell 1000 of item_id to shop_id:
 
 ```yaml
 shopguiplussell:
-  type: "shopguiplus_sellcertain"
+  type: "shopguiplus_sell"
   shop-id: "shop_id"                    # shopgui+ id of the shop that contains the item.
   item-id: "item_id"                    # shopgui+ id of item to sell
   amount: 1000                          # amount of thing to sell
