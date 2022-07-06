@@ -80,5 +80,6 @@
 ### **Other**
 
 * [PlaceholderAPI](PlaceholderAPI)
+* [Quest debugger](Quest-debugger)
 * [Data migration tool](Data-migration-tool)
 * [Contributing to the wiki](Contributing-to-the-wiki)
