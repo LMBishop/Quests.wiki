@@ -1,6 +1,6 @@
 Place a set amount of blocks.
 
-Since Quests v3.13, <code>blockplacecertain</code> and <code>blockplace</code> have been merged into one.
+Since Quests v3.13, <code>blockplacecertain</code> and <code>blockplace</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
