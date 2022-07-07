@@ -2,7 +2,7 @@
 
 Buy a certain number of items from a ShopGUI+ shop.
 
-Since Quests v3.13, <code>shopguiplus_buycertain</code> and <code>shopguiplus_buy</code> have been merged into one.
+Since Quests v3.13, <code>shopguiplus_buycertain</code> and <code>shopguiplus_buy</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
