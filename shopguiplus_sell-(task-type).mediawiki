@@ -2,7 +2,7 @@
 
 Sell a certain number of items to a ShopGUI+ shop.
 
-Since Quests v3.13, <code>shopguiplus_sellcertain</code> and <code>shopguiplus_sell</code> have been merged into one.
+Since Quests v3.13, <code>shopguiplus_sellcertain</code> and <code>shopguiplus_sell</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
