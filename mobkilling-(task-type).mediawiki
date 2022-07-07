@@ -1,6 +1,6 @@
 Kill a set amount of mobs.
 
-Since Quests v3.13, <code>mobkillingcertain</code> and <code>mobkilling</code> have been merged into one.
+Since Quests v3.13, <code>mobkillingcertain</code> and <code>mobkilling</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
