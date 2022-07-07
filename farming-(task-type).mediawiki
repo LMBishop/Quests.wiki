@@ -2,7 +2,7 @@
 
 Farm a set amount of crops.
 
-Since Quests v3.13, <code>farmingcertain</code> and <code>farming</code> have been merged into one.
+Since Quests v3.13, <code>farmingcertain</code> and <code>farming</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
