@@ -1,6 +1,6 @@
 Cook a set amount of an item.
 
-Since Quests v3.13, <code>smeltingcertain</code> and <code>smelting</code> have been merged into one.
+Since Quests v3.13, <code>smeltingcertain</code> and <code>smelting</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
