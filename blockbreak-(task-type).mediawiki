@@ -1,6 +1,6 @@
 Breaka set amount of blocks.
 
-Since Quests v3.13, <code>blockbreakcertain</code> and <code>blockbreak</code> have been merged into one.
+Since Quests v3.13, <code>blockbreakcertain</code> and <code>blockbreak</code> have been merged into one. Both names can be used to refer to this task.
 
 == Options ==
 {|
