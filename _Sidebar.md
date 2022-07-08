@@ -6,6 +6,8 @@
 
 [Getting started](Getting-started)
 
+[Downloading](download)
+
 [Tips](Tips)
 
 [Commands and permissions](Commands-and-permissions)
