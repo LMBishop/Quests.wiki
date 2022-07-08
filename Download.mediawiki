@@ -1,0 +1,9 @@
+Quests is distributed at the following sites:
+
+* [https://www.spigotmc.org/resources/quests-1-8-1-19-set-up-goals-for-players.23696/ SpigotMC]
+* [https://polymart.org/resource/quests.938 Polymart]
+* [https://songoda.com/marketplace/product/quests-quests.544 Songoda]
+* [https://hangar.benndorf.dev/LMBishop/Quests Hangar (testing)]
+* [https://github.com/LMBishop/Quests/releases GitHub]
+
+Please note Hangar is still in active development and testing. It may be removed at any time.
