@@ -14,6 +14,9 @@ These are also listed on the sidebar.
 
 ***
 
+> **Note**
+> This is a note
+
 Welcome to Quests! This wiki should help you with creating your own custom quests on your server.
 
 ### What is a quest?
