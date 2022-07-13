@@ -1,14 +1,6 @@
 __NOTOC__
 = Quests =
 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
-
 Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
 
 '''🌟 New & Highlighted Articles'''
