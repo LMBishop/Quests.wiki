@@ -3,10 +3,11 @@ Release builds of Quests are officially distributed at the sites on this page. S
 == Release builds ==
 
 * [https://www.spigotmc.org/resources/quests-1-8-1-19-set-up-goals-for-players.23696/ SpigotMC (preferred)]
+* [https://modrinth.com/mod/quests Modrinth]
 * [https://polymart.org/resource/quests.938 Polymart]
 * [https://songoda.com/marketplace/product/quests-quests.544 Songoda]
-* [https://hangar.benndorf.dev/LMBishop/Quests Hangar (testing)]
 * [https://github.com/LMBishop/Quests/releases GitHub]
+* <s>[https://hangar.benndorf.dev/LMBishop/Quests Hangar (testing)]</s>
 
 Please note Hangar is still in active development and testing. It may be removed at any time.
 
