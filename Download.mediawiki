@@ -1,3 +1,4 @@
+__NOTOC__
 Release builds of Quests are officially distributed at the sites on this page. Sources not listed here may contain modified, or outdated versions. 
 
 == Release builds ==
@@ -10,6 +11,12 @@ Release builds of Quests are officially distributed at the sites on this page. S
 * <s>[https://hangar.benndorf.dev/LMBishop/Quests Hangar (testing)]</s>
 
 Please note Hangar is still in active development and testing. It may be removed at any time.
+
+=== Distribution status ===
+
+Some platforms may not be up-to-date yet.
+
+<img src="https://mcbadges.leonardobishop.com/quests.svg"/>
 
 == Development builds ==
 
