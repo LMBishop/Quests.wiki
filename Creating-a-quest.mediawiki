@@ -163,7 +163,6 @@ options:
   permission-required: false
 ```
 === Cancellable ===
-:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
 :''<code>options.cancellable</code>''
 '''Optional.''' Whether or not this quest can be cancelled. If global or local quest autostart is enabled, or is cancelling quests is disabled, then this option is ignored.
 
@@ -173,7 +172,6 @@ options:
   cancellable: false
 ```
 === Counts towards limit ===
-:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
 :''<code>options.counts-towards-limit</code>''
 '''Optional.''' Whether or not this quest counts towards the players quest started limit. If global quest autostart is enabled, this will have no effect as quest limits are disabled.
 
@@ -203,7 +201,6 @@ options:
     time: 1440     # minutes
 ```
 === Time limit ===
-:'''⚙️ This section describes a feature currently only available in a [https://github.com/LMBishop/Quests/actions development build] of quests.'''
 :''<code>options.time-limit</code>''
 '''Optional.''' Whether or not this quest has a time limit to complete it. If the time limit is reached, the quest will be cancelled and progress reset.
 
