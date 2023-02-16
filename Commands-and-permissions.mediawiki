@@ -34,8 +34,14 @@
 ** '''/quests a/admin about''' - view plugin information.
 
 == Permissions ==
-* <code>quests.command</code> - for basic commands
-* <code>quests.command.random</code> - for starting a random quest
+* <code>quests.command</code> - to view the quest menu (/quests)
+* <code>quests.command.category</code> - to view a specific category (/q category)
+* <code>quests.command.started</code> - to view quest started menu (/q started)
+* <code>quests.command.quest</code> - to use /q quest
+* <code>quests.command.start</code> - to start a quest by command (/q start)
+* <code>quests.command.track</code> - to cancel a quest by command (q track)
+* <code>quests.command.cancel</code> - to cancel a quest by command (/q cancel)
+* <code>quests.command.random</code> - to starting a random quest (/q random)
 * <code>quests.admin</code> - for admin commands
 
 The following are dependent on specific quests & categories:
