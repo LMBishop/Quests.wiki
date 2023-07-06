@@ -1,28 +1,8 @@
-Test if a player has a permission.
+----
+== ⛔ The Quests documentation has moved! ==
 
-== Options ==
-{|
-|-
-! Key
-! Description
-! Type
-! Required
-! Default
-! Notes
-|-
-| <code>permission</code>
-| The permission the player should have.
-| String
-| Yes
-| -
-| -
-|}
+'''You can view this page on the wiki's new home at:'''
 
-== Examples ==
-Check if player has permission <code>some.permission.name</code>:
+https://quests.leonardobishop.com/task-types/built-in-task-types.html
 
-```yaml
-permission:
-  type: "permission"
-  permission: "some.permission.name"    # permission required to be marked as complete
-```
+----
