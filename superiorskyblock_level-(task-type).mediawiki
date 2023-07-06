@@ -1,30 +1,8 @@
-: ''Requires the SuperiorSkyblock plugin to activate.''
+----
+== ⛔ The Quests documentation has moved! ==
 
-Reach a certain SuperiorSkyblock level.
+'''You can view this page on the wiki's new home at:'''
 
-== Options ==
-{|
-|-
-! Key
-! Description
-! Type
-! Required
-! Default
-! Notes
-|-
-| <code>level</code>
-| The level to reach.
-| Integer
-| Yes
-| -
-| -
-|}
+https://quests.leonardobishop.com/task-types/external-task-types.html
 
-== Examples ==
-Reach island level 10:
-
-```yaml
-superiorskyblock:
-  type: "superiorskyblock_level"
-  level: 10                             # island level needed
-```
+----
