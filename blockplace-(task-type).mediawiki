@@ -3,6 +3,6 @@
 
 '''You can view this page on the wiki's new home at:'''
 
-https://quests.leonardobishop.com/task-types/blockbreak-(task-type).html
+https://quests.leonardobishop.com/task-types/blockplace-(task-type).html
 
 ----
