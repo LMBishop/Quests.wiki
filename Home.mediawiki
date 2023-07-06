@@ -2,7 +2,7 @@ __NOTOC__
 ----
 == ⛔ The Quests documentation has moved! ==
 
-This page contains outdated information.''' You can view this page on the wiki's new home at:
+'''This page contains outdated information.''' You can view this page on the wiki's new home at:
 
 https://quests.leonardobishop.com/
 
