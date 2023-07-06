@@ -1,47 +1,8 @@
-Execute a specific command.
+----
+== ⛔ The Quests documentation has moved! ==
 
-This task may not work for commands not properly registered with the server (e.g. commands made with plugins like DeluxeMenu).
+'''You can view this page on the wiki's new home at:'''
 
-== Options ==
-{|
-|-
-! Key
-! Description
-! Type
-! Required
-! Default
-! Notes
-|-
-| <code>command</code>
-| The command to execute.
-| String
-| Yes
-| -
-| -
-|-
-| <code>ignore-case</code>
-| Whether the casing of the command should be ignored.
-| Boolean
-| No
-| false
-| -
-|-
-| <code>worlds</code>
-| Worlds which should count towards the progress.
-| List of world names
-| No
-| -
-| -
-|}
+https://quests.leonardobishop.com/task-types/built-in-task-types.html
 
-== Examples ==
-Ask for help:
-
-```yaml
-command:
-  type: "command"
-  command: "help"                       # command to execute
-  ignore-case: true                     # (OPTIONAL) ignore capitalisation  - default: false
-  worlds:                               # (OPTIONAL) restrict to certain worlds
-   - "world"
-```
+----
