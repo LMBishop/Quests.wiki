@@ -1,4 +1,13 @@
 __NOTOC__
+----
+== ⛔ The Quests documentation has moved! ==
+
+'''This page contains outdated information.''' You can view this page on the wiki's new home at:
+
+https://quests.leonardobishop.com/download.html
+
+----
+
 Release builds of Quests are officially distributed at the sites on this page. Sources not listed here may contain modified, or outdated versions. 
 
 == Release builds ==
