@@ -1,4 +1,12 @@
 __NOTOC__
+----
+== ⛔ The Quests documentation has moved! ==
+
+This page contains outdated information.''' You can view this page on the wiki's new home at:
+
+https://quests.leonardobishop.com/
+
+----
 = Quests =
 
 Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
